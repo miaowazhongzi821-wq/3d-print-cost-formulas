@@ -1,0 +1,5 @@
+Part Name,Material,Sliced Weight (g),Waste %,Spool Price ($/kg),Print Hours,Printer Watts,kWh Rate ($),Machine $/hr,Failure %,Labor Mins,Labor $/hr,Box & Hardware ($),Markup,Filament Cost,Power Cost,Machine Cost,Failure Buffer,Labor Cost,True Unit Cost,Suggested Retail Quote
+3DBenchy Calibration Boat,PLA,14.2,8,22,1.1,110,0.16,0.383,5,5,20,0.00,2.5,=C2*(1+D2/100)*(E2/1000),=(G2/1000)*F2*H2,=F2*I2,=(O2+P2+Q2)*((J2/100)/(1-J2/100)),=(K2/60)*L2,=O2+P2+Q2+R2+S2+M2,=T2*N2
+Functional Wall Bracket,PETG,68.0,8,22,3.2,110,0.16,0.383,5,10,20,0.60,2.5,=C3*(1+D3/100)*(E3/1000),=(G3/1000)*F3*H3,=F3*I3,=(O3+P3+Q3)*((J3/100)/(1-J3/100)),=(K3/60)*L3,=O3+P3+Q3+R3+S3+M3,=T3*N3
+Etsy Geometric Planter,PLA,145.0,8,22,5.8,110,0.16,0.383,5,15,20,0.60,2.5,=C4*(1+D4/100)*(E4/1000),=(G4/1000)*F4*H4,=F4*I4,=(O4+P4+Q4)*((J4/100)/(1-J4/100)),=(K4/60)*L4,=O4+P4+Q4+R4+S4+M4,=T4*N4
+Articulated Crystal Dragon,PLA,240.0,8,22,10.5,110,0.16,0.383,5,20,20,0.60,2.5,=C5*(1+D5/100)*(E5/1000),=(G5/1000)*F5*H5,=F5*I5,=(O5+P5+Q5)*((J5/100)/(1-J5/100)),=(K5/60)*L5,=O5+P5+Q5+R5+S5+M5,=T5*N5
